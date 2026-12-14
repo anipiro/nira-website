@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nira | Data Access Governance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <svg class="logo__icon" viewBox="0 0 20 24" aria-hidden="true">
+          <path d="M10 0 L20 4 V11 C20 18 15 22 10 24 C5 22 0 18 0 11 V4 Z" fill="#3b8ef0"/>
+          <path d="M10 0 L20 4 V11 C20 18 15 22 10 24 Z" fill="#ffffff"/>
+        </svg>
+        <span>nira</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#">What is Nira?</a>
+        <a href="#" class="has-arrow">Product</a>
+        <a href="#">Customers</a>
+        <a href="#" class="has-arrow">Use Cases</a>
+        <a href="#" class="has-arrow">Resources</a>
+        <a href="#">Tour</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#" class="signin">Sign In</a>
+        <a href="#" class="btn btn--blue">
+          <svg class="btn__icon" viewBox="0 0 20 24"><path d="M10 0 L20 4 V11 C20 18 15 22 10 24 C5 22 0 18 0 11 V4 Z" fill="currentColor"/></svg>
+          See a Demo
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== SECTION 1: HERO ===== -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <h1>
+          <span class="blue">Data Access Governance</span> for
+          Dropbox, Google Drive &amp; Microsoft 365
+        </h1>
+        <p class="hero__sub">
+          Manage file access permissions and secure sensitive cloud data from unauthorized sharing.
+        </p>
+
+        <form class="demo-form" onsubmit="return false;">
+          <input type="email" placeholder="Your work email">
+          <button type="submit" class="btn btn--white">
+            <svg class="btn__icon" viewBox="0 0 20 24"><path d="M10 0 L20 4 V11 C20 18 15 22 10 24 C5 22 0 18 0 11 V4 Z" fill="#3b8ef0"/></svg>
+            See a Demo
+          </button>
+        </form>
+
+        <p class="works-with">Nira works with</p>
+        <img class="partners" src="images/partners.png" alt="Dropbox, Google Workspace, Microsoft 365">
+      </div>
+
+      <div class="hero__image">
+        <div class="window">
+          <img src="images/dashboard.png" alt="Nira dashboard">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: HOW NIRA WORKS ===== -->
+  <section class="how">
+    <div class="container">
+      <h2>How Nira Works</h2>
+      <p class="how__sub">
+        Nira integrates with multiple cloud file applications, enabling you to view<br>
+        and manage thousands of access permissions in one transparent interface.
+      </p>
+
+      <div class="features">
+        <div class="feature feature--green active">
+          <h3><span class="feature__icon">&#9776;</span> Get visibility</h3>
+          <p>View and filter all access permissions and security risks.</p>
+        </div>
+        <div class="feature feature--orange">
+          <h3><span class="feature__icon">&#9634;</span> Manage access</h3>
+          <p>Update permissions for any amount of data assets in seconds.</p>
+        </div>
+        <div class="feature feature--purple">
+          <h3><span class="feature__icon">&#10227;</span> Enforce security</h3>
+          <p>Implement automated Data Access Governance security policies.</p>
+        </div>
+      </div>
+
+      <div class="window window--center">
+        <img src="images/dashboard.png" alt="Nira dashboard – All items">
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
